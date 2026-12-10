@@ -21,7 +21,7 @@ An exploratory and data-cleaning evaluation of the employee engagement survey da
 - **Unit of analysis:** Each row represents an individual question-response record (`Response ID` `1` to `14,710`) rather than a respondent-level profile.
 
 ## Repository Structure
-- `      [HR Employee Survey Responses.xlsx}` — Raw employee engagement survey dataset and data dictionary
-- `HR_response_data_cleaned.xlsx` — Cleaned and standardized survey dataset
-- scripts/clean_hr_survey.m` — Power Query M script documenting all data-cleaning transformations
+- `[(HR_Employee_Survey_Responses.xlsx)}` — Raw employee engagement survey dataset and data dictionary
+- `(HR_response_data_cleaned.xlsx)` — Cleaned and standardized survey dataset
+- (scripts/clean_hr_survey.m)` — Power Query M script documenting all data-cleaning transformations
 - `README.md` — Project overview, summary statistics, and data quality notes
