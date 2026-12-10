@@ -22,6 +22,9 @@ An exploratory and data-cleaning evaluation of the employee engagement survey da
 
 ## Repository Structure
 *[HR%20Employee%20Survey%20Responses.xlsx](HR%20Employee%20Survey%20Responses.xlsx) — Raw employee engagement survey dataset and data dictionary
+
 *[HR_response_data_cleaned.xlsx](HR_response_data_cleaned.xlsx) — Cleaned and standardized survey dataset
+
 *[scripts/clean_hr_survey.m](scripts/clean_hr_survey.m) — Power Query M script documenting all data-cleaning transformations
+
 *README.md` — Project overview, summary statistics, and data quality notes
